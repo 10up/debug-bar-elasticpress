@@ -9,6 +9,9 @@ on:
     branches:
       - develop
 
+permissions:
+  contents: read
+
 jobs:
   lint_js_css:
     name: Lint JS and CSS
