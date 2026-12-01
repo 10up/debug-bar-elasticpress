@@ -3,6 +3,8 @@ on:
   push:
     tags:
     - "*"
+permissions:
+  contents: read
 jobs:
   tag:
     name: Deploy plugin version to WP.org
